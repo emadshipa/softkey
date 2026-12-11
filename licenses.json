@@ -47,6 +47,16 @@
       "bound_hwid": "8b9bceab3f4d967049137b8f2350f0c865c68915794f4fa681df3da2c8e1ed15",
       "activated_at": "2026-12-11",
       "key_type": "classic"
+    },
+    {
+      "license_key": "8CD6-A2A9-0A0D-9C6F-A9F4",
+      "status": "active",
+      "created_at": "2026-12-12",
+      "expires_at": "2027-01-12",
+      "note": "campy",
+      "bound_hwid": "f4e45761dace7c656f83ddb74879b59f95915cce664f484f6bdbb5930c27c62f",
+      "activated_at": "2026-12-12",
+      "key_type": "classic"
     }
   ]
 }
